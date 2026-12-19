@@ -1,0 +1,185 @@
+/* ==========================================================
+   Стоматологический кабинет «Нажели» — дополнения к теме
+   «Клиническая чистота» (палитра: бирюзово-синий + лаймовый)
+   ========================================================== */
+
+/* ---------- фирменный знак в шапке и подвале ---------- */
+.brand__mark { width: 46px; height: 46px; border-radius: 14px; }
+.brand__txt b { font-size: 18px; letter-spacing: 0.01em; }
+.footer .brand__txt b { color: #fff; }
+.footer .brand__txt i { color: rgba(255, 255, 255, 0.55); }
+.brand--light .brand__mark { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16); }
+
+/* ---------- главный экран ---------- */
+.hero__photo { background: #E9DCD6; }
+.hero__photo img { object-position: 35% 50%; }
+.hero h1 .hl { color: var(--accent-2); background: none; padding: 0; border-radius: 0; }
+
+/* ---------- мобильное меню: второй телефон, подвал ---------- */
+.nav__phone--2 { font-size: 18px; font-weight: 600; margin-top: -10px; }
+.footer__col .footer__phone--2 { font-size: 17px; }
+.footer .soc-btn { background: transparent; border-color: rgba(255, 255, 255, 0.16); color: #fff; }
+.footer .soc-btn svg { color: #8FDDEC; }
+.footer .soc-btn:hover { border-color: var(--accent); color: #fff; }
+
+/* ---------- врачи: три карточки в ряд ---------- */
+.doc-grid--3 { grid-template-columns: repeat(3, 1fr); }
+
+/* ---------- услуги: 4 карточки в ряд ---------- */
+.svc-grid--4 { grid-template-columns: repeat(4, 1fr); }
+.svc__badge { white-space: normal; line-height: 1.25; text-align: left; }
+.svc--limited .svc__img { filter: saturate(0.6); opacity: 0.94; }
+
+/* ---------- модальное окно услуги: структурированный текст ---------- */
+.sheet__sub { margin: 4px 0 0; font-family: var(--dlg-font-head); font-size: 14px; font-weight: 700; color: var(--dlg-ink); }
+.sheet__list { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 14px; line-height: 1.5; color: var(--dlg-ink); }
+.sheet__list li::marker { color: var(--dlg-accent); }
+.sheet__figure { margin: 4px 0 0; padding: 12px; border: 1px solid var(--dlg-line); border-radius: 16px; background: #F5FAFB; text-align: center; }
+.sheet__figure img { display: block; max-width: 100%; max-height: 190px; width: auto; height: auto; margin: 0 auto; border-radius: 10px; }
+.sheet__figure figcaption { margin-top: 8px; font-size: 12.5px; line-height: 1.4; color: var(--dlg-muted); }
+.sheet__sched--note { background: #FFF6E3; }
+.sheet__sched--note svg { color: #B77A0A; }
+.sheet--service .sheet__media { min-height: 300px; }
+/* иконка направления всегда видна вверху левой колонки, даже если текст услуги длинный */
+.sheet--service .sheet__media--icon { place-items: start center; padding-top: 46px; }
+.sheet--doctor .sheet__media img { object-position: 50% 45%; }
+
+/* ---------- галерея улыбок (широкие кадры) ---------- */
+.gal--wide { grid-template-columns: repeat(3, 1fr); grid-auto-rows: auto; }
+.gal--wide .gal__item { aspect-ratio: 16 / 9.4; }
+.gal--wide .gal__item img { object-position: 50% 45%; }
+
+/* ---------- превью прайс-листа на главной ---------- */
+.price-preview { margin-top: 22px; padding: 24px 26px 20px; background: #fff; border: 1px solid var(--line); border-radius: 26px; }
+.price-preview__head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+.price-preview__head h3 { margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.015em; }
+.price-preview .price-row__title { font-size: 14.5px; }
+.price-preview .muted-note { margin-top: 14px; }
+.doc__ico i.doc__ico--price { font-size: 12px; letter-spacing: 0; padding: 1px 7px; }
+
+/* ---------- отзывы: три карточки ---------- */
+.rev-grid--3 { grid-template-columns: repeat(3, 1fr); }
+.rev-grid--3 .rev { height: 100%; }
+.rev__top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.rev__stars { color: var(--gold); font-size: 13px; letter-spacing: 2px; white-space: nowrap; }
+.rev footer { border-top: 1px solid var(--line); }
+.rev footer b { line-height: 1.25; }
+
+/* ---------- страница прайс-листа ---------- */
+.price-chips { background: rgba(241, 248, 250, 0.94); }
+.price-toolbar { margin-bottom: 16px; }
+.price-empty[hidden] { display: none; }
+.price-note { align-items: flex-start; }
+.price-note__btns { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* ---------- таблицы графиков приёма ---------- */
+.sched-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 22px; background: #fff; }
+.sched { width: 100%; min-width: 780px; border-collapse: collapse; }
+.sched th, .sched td { padding: 13px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-size: 14px; line-height: 1.45; }
+.sched thead th { background: var(--accent-soft); color: var(--ink); font-family: var(--font-head); font-weight: 700; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+.sched tbody tr:last-child td { border-bottom: 0; }
+.sched td b { font-family: var(--font-head); font-weight: 600; }
+.sched .sched__role { display: block; margin-top: 2px; color: var(--muted); font-size: 12.5px; }
+.sched td.is-on { background: rgba(15, 166, 199, 0.08); color: var(--accent-deep); font-weight: 600; white-space: nowrap; }
+.sched td.is-off { color: var(--muted); }
+.sched tr.is-note td { background: #FFF6E3; color: #7A5208; font-size: 13.5px; }
+.sched tr.is-total td { background: var(--bg); font-size: 13px; color: var(--ink-2); }
+.sched--compact { min-width: 620px; }
+.sched-hint { display: none; margin: 8px 0 0; font-size: 12.5px; color: var(--muted); }
+.sched-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin-top: 14px; font-size: 13px; line-height: 1.5; color: var(--muted); }
+.sched-legend b { color: var(--ink-2); font-weight: 600; }
+.section-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+
+/* ---------- контакты: оплата и второй телефон ---------- */
+.pay-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.pay-pill { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-family: var(--font-head); font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.pay-pill svg { width: 15px; height: 15px; color: var(--accent-deep); flex: 0 0 auto; }
+/* ---------- «Мы на карте»: большой виджет 2ГИС ---------- */
+.map-section { background: linear-gradient(180deg, #DDF1F6 0%, var(--bg) 46%, var(--bg) 100%); }
+.map-wide__frame { position: relative; height: clamp(360px, 36vw, 500px); border-radius: 28px; overflow: hidden; border: 1px solid var(--line); background: #E0F2F7; box-shadow: var(--shadow-soft); }
+.map-wide__frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+.map-wide__bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 24px; margin-top: 16px; padding: 16px 18px 16px 24px; background: #fff; border: 1px solid var(--line); border-radius: 22px; }
+.map-wide__info { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; min-width: 0; }
+.map-wide__info b { font-family: var(--font-head); font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
+.map-wide__info span { font-size: 14px; color: var(--muted); }
+.map-wide__btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.map-wide__btns .btn { padding: 12px 18px; font-size: 14px; }
+
+/* ---------- контакты: карточка «Часы работы» (как в шаблоне «Клиническая чистота») ---------- */
+.hours-card { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: clamp(22px, 3vw, 32px); background: #fff; border: 1px solid var(--line); border-radius: 30px; box-shadow: var(--shadow-soft); }
+.hours-card h3 { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: clamp(22px, 2.2vw, 28px); letter-spacing: -0.02em; }
+.hours-card .hours { width: 100%; max-width: none; gap: 0; }
+.hours-card .hours__row { padding: 9px 0; border-bottom: 1px dashed var(--line); font-size: 15px; }
+.hours-card .hours__row:last-child { border-bottom: 0; }
+.hours-card__note { margin: 0; font-size: 14px; line-height: 1.58; color: var(--muted); }
+.hours-card .pay-pills { margin-top: -4px; }
+.hours-card__btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+
+.contacts__phones { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.contacts__phones a { text-decoration: none; }
+.contacts__phones a:hover { color: var(--accent-deep); }
+.contacts__phone--2 { font-size: 20px; }
+
+/* ---------- документы: сетки сканов ---------- */
+.cert-grid--3 { grid-template-columns: repeat(3, 1fr); }
+.cert-card__kind { display: inline-flex; align-self: flex-start; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-deep); font-family: var(--font-head); font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+.article-card + .article-card { margin-top: 22px; }
+.doc-sub { margin: 30px 0 14px; font-family: var(--font-head); font-weight: 700; font-size: clamp(21px, 2.2vw, 28px); line-height: 1.18; letter-spacing: -0.02em; }
+.doc-sub:first-child { margin-top: 0; }
+
+/* ---------- адаптив ---------- */
+@media (max-width: 1024px) {
+  .svc-grid--4 { grid-template-columns: repeat(2, 1fr); }
+  .rev-grid--3 { grid-template-columns: 1fr; }
+  .doc-grid--3 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  .docs__grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 860px) {
+  .sched-hint { display: block; }
+}
+@media (max-width: 640px) {
+  .sched--compact { min-width: 0; }
+  .sched--compact th, .sched--compact td { padding: 10px 9px; font-size: 13px; }
+}
+@media (max-width: 760px) {
+  .cert-grid--3 { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .doc-grid--3 { grid-template-columns: 1fr; }
+  .hero__badges { display: grid; gap: 6px; }
+  .hero__badges .h_rate { width: 100%; display: grid; grid-template-columns: 15px 1fr; column-gap: 8px; row-gap: 0; align-items: center; padding: 9px 13px; }
+  .hero__badges .h_rate svg { grid-row: 1 / span 2; margin-top: 0; }
+  .hero__badges .h_rate b { white-space: nowrap; }
+  .hero__badges .h_rate i { white-space: normal; }
+  .section-actions .btn { flex: 1 1 100%; white-space: normal; text-align: center; line-height: 1.25; padding: 12px 16px; }
+}
+
+@media (max-width: 760px) {
+  .svc-grid--4 { grid-template-columns: 1fr; }
+  .gal--wide { grid-template-columns: 1fr; }
+  .gal--wide .gal__item { aspect-ratio: 16 / 9.4; }
+  .price-preview { padding: 18px 16px 16px; border-radius: 22px; }
+  .sched th, .sched td { padding: 11px 12px; }
+  .hero__card--top { max-width: 225px; }
+  .sheet__figure img { max-height: 150px; }
+  /* «Мы на карте»: компактная карточка под картой */
+  .map-wide__frame { height: 360px; border-radius: 22px; }
+  .map-wide__bar { padding: 14px 14px 16px; border-radius: 20px; }
+  .map-wide__info { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .map-wide__btns { width: 100%; flex-direction: column; }
+  .map-wide__btns .btn { width: 100%; }
+}
+
+/* ---------- карта 2ГИС на смартфонах: во всю ширину + масштабирование виджета ----------
+   Встроенный виджет рисует карточку организации в «широком» макете (~460 px),
+   поэтому на узких экранах iframe шириной 500 px масштабируется под ширину экрана
+   (точный zoom и высоту контейнера задаёт fit2gis() в app.js). */
+@media (max-width: 560px) {
+  .map-wide__frame { margin-left: -18px; margin-right: -18px; border-radius: 0; border-left: 0; border-right: 0; height: 340px; }
+  .map-wide__frame iframe { width: 500px; height: 470px; zoom: 0.72; }
+  .hours-card { border-radius: 24px; padding: 20px 18px 22px; }
+  .hours-card__btns { width: 100%; }
+  .hours-card__btns .btn { flex: 1 1 auto; }
+}

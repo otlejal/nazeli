@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" width="600" height="660">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#27BBD8"/><stop offset="1" stop-color="#086E8A"/>
+    </linearGradient>
+    <radialGradient id="r" cx="0.8" cy="0.12" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="660" fill="url(#g)"/>
+  <rect width="600" height="660" fill="url(#r)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="3">
+    <circle cx="80" cy="590" r="150"/><circle cx="80" cy="590" r="96"/><circle cx="560" cy="70" r="120"/>
+  </g>
+  <g transform="translate(300 292)" opacity="0.20">
+    <path fill="#ffffff" transform="translate(-132 -132) scale(4.2)" d="M32 14.4c-4.6 0-7.8-2.5-12.4-2.5C13 11.9 8.6 16.9 8.6 23.8c0 6 3.1 10.2 5.4 15.9 1.8 4.7 2.8 12.5 6.2 12.5 3.1 0 3.5-5.6 4.7-10.7 1-4.4 3.1-7.4 7.4-7.4s6.4 3 7.4 7.4c1.2 5.1 1.6 10.7 4.7 10.7 3.4 0 4.4-7.8 6.2-12.5C52.9 34 56 29.8 56 23.8 56 16.9 51.6 11.9 45 11.9c-4.6 0-7.8 2.5-12.4 2.5z"/>
+  </g>
+  <text x="300" y="338" text-anchor="middle" font-family="'Segoe UI', 'Arial', sans-serif" font-size="150" font-weight="700" fill="#ffffff" letter-spacing="2">НН</text>
+  <text x="300" y="614" text-anchor="middle" font-family="'Segoe UI', 'Arial', sans-serif" font-size="24" font-weight="600" fill="#ffffff" fill-opacity="0.86" letter-spacing="7">НАЖЕЛИ</text>
+</svg>
